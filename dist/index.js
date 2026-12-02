@@ -23637,9 +23637,15 @@ var require_commonjs2 = __commonJS({
       return !isNaN(str) ? parseInt(str, 10) : str.charCodeAt(0);
     }
     function escapeBraces(str) {
+      if (str.indexOf("\\") === -1) {
+        return str;
+      }
       return str.replace(slashPattern, escSlash).replace(openPattern, escOpen).replace(closePattern, escClose).replace(commaPattern, escComma).replace(periodPattern, escPeriod);
     }
     function unescapeBraces(str) {
+      if (str.indexOf("\0") === -1) {
+        return str;
+      }
       return str.replace(escSlashPattern, "\\").replace(escOpenPattern, "{").replace(escClosePattern, "}").replace(escCommaPattern, ",").replace(escPeriodPattern, ".");
     }
     function pushAll(target, items) {
@@ -23800,7 +23806,7 @@ var require_commonjs2 = __commonJS({
         incr *= -1;
         test = gte;
       }
-      const pad = n.some(isPadded);
+      const pad = isPadded(n[0]) || isPadded(n[1]);
       const cost = pad ? width : 1;
       let length = 0;
       for (let i = x; test(i, y) && N.length < max; i += incr) {
