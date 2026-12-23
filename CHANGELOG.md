@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.11](https://github.com/OctopusDeploy/create-ephemeral-environment/compare/v1.1.10...v1.1.11) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps-dev:** bump semver from 6.3.1 to 6.3.2 ([#201](https://github.com/OctopusDeploy/create-ephemeral-environment/issues/201)) ([04575c8](https://github.com/OctopusDeploy/create-ephemeral-environment/commit/04575c8400464fe001970b3ff54f883928f8a348))
+* **deps:** bump axios from 1.20.0 to 1.23.0 ([#210](https://github.com/OctopusDeploy/create-ephemeral-environment/issues/210)) ([c8fa96f](https://github.com/OctopusDeploy/create-ephemeral-environment/commit/c8fa96f493f25f599571876cf8f6758cdff93656))
+
 ## [1.1.10](https://github.com/OctopusDeploy/create-ephemeral-environment/compare/v1.1.9...v1.1.10) (2026-12-01)
 
 
